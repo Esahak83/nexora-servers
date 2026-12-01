@@ -1,0 +1,42 @@
+{
+  "app": "NEXORA TUNNEL",
+  "version": 1,
+  "announcementTitle": "Announcement",
+  "announcementBody": "সবাই আমাদের টেলিগ্রাম এ জয়েন থাকেন।\nযে কোন আপডেট তারাতারি পাবেন।",
+  "telegramUrl": "https://t.me/NexoraZone45",
+  "configs": [
+    {
+      "id": "slowdns-server-1",
+      "name": "SlowDNS Direct 1",
+      "description": "SSH • SlowDNS (DNSTT)",
+      "countryCode": "BD",
+      "countryGroup": "SLOWDNS SERVERS",
+      "category": "TUNNELS",
+      "protocolEngine": "SSH",
+      "subProtocol": "SLOWDNS",
+      "host": "ns-th2.vpnjantit.com",
+      "port": 22,
+      "uuid": "",
+      "sshUsername": "esahak7857-vpnjantit.com",
+      "sshPassword": "228960",
+      "sshCompression": false,
+      "ovpnProfileText": "",
+      "ovpnRequiresAuth": false,
+      "network": "UDP",
+      "security": "None",
+      "sni": "",
+      "flow": "",
+      "useOfficialServer": false,
+      "useCustomPayload": false,
+      "customPayload": "",
+      "useProxy": false,
+      "proxyHost": "",
+      "proxyPort": 8080,
+      "tunnelOverDns": true,
+      "slowDnsNameserver": "ns-th2.vpnjantit.com",
+      "slowDnsPublicKey": "fe4ee13e2017d44827cf840de6269c37f918b8df8488262902d4b73e31460955",
+      "dnsResolver": "8.8.8.8:53",
+      "expiresAtMillis": 1796669574913
+    }
+  ]
+    }
