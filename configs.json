@@ -14,10 +14,10 @@
       "category": "TUNNELS",
       "protocolEngine": "SSH",
       "subProtocol": "SLOWDNS",
-      "host": "ns-th2.vpnjantit.com",
+      "host": "ns-sggs3.vpnjantit.com",
       "port": 22,
       "uuid": "",
-      "sshUsername": "esahak7857-vpnjantit.com",
+      "sshUsername": "chek7899-vpnjantit.com",
       "sshPassword": "228960",
       "sshCompression": false,
       "ovpnProfileText": "",
@@ -33,8 +33,8 @@
       "proxyHost": "",
       "proxyPort": 8080,
       "tunnelOverDns": true,
-      "slowDnsNameserver": "ns-th2.vpnjantit.com",
-      "slowDnsPublicKey": "fe4ee13e2017d44827cf840de6269c37f918b8df8488262902d4b73e31460955",
+      "slowDnsNameserver": "ns-sggs3.vpnjantit.com",
+      "slowDnsPublicKey": "8ad6ca2203cd8b83102f193c0fde8050c0e77ffc54265e80678042b1fa06d21a",
       "dnsResolver": "8.8.8.8:53",
       "expiresAtMillis": 1796669574913
     }
