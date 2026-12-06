@@ -3,7 +3,11 @@
   "version": 1,
   "announcementTitle": "Announcement",
   "announcementBody": "সবাই আমাদের টেলিগ্রাম এ জয়েন থাকেন।\nযে কোন আপডেট তারাতারি পাবেন।",
+  "announcementIntervalHours": 24,
   "telegramUrl": "https://t.me/NexoraZone45",
+  "approvedHardwareIds": [
+    "90ce33476bdb029344041014f1013660"
+  ],
   "configs": [
     {
       "id": "slowdns-server-1",
@@ -14,29 +18,38 @@
       "category": "TUNNELS",
       "protocolEngine": "SSH",
       "subProtocol": "SLOWDNS",
-      "host": "ns-sggs3.vpnjantit.com",
+      "host": "ns-th1.vpnjantit.com",
       "port": 22,
-      "uuid": "",
-      "sshUsername": "chek7899-vpnjantit.com",
+      "sshUsername": "Normal799-vpnjantit.com",
       "sshPassword": "228960",
-      "sshCompression": false,
-      "ovpnProfileText": "",
-      "ovpnRequiresAuth": false,
       "network": "UDP",
       "security": "None",
-      "sni": "",
-      "flow": "",
-      "useOfficialServer": false,
-      "useCustomPayload": false,
-      "customPayload": "",
-      "useProxy": false,
-      "proxyHost": "",
-      "proxyPort": 8080,
       "tunnelOverDns": true,
-      "slowDnsNameserver": "ns-sggs3.vpnjantit.com",
-      "slowDnsPublicKey": "8ad6ca2203cd8b83102f193c0fde8050c0e77ffc54265e80678042b1fa06d21a",
+      "slowDnsNameserver": "ns-th1.vpnjantit.com",
+      "slowDnsPublicKey": "a113f9067729c8b0fcf9ddbfffb658d1d8f7f9c40b742df57fc2d3f9ed845e7c",
+      "dnsResolver": "8.8.8.8:53",
+      "expiresAtMillis": 1796669574913
+    },
+    {
+      "id": "vip-bd-slowdns-1",
+      "name": "Slow Dns Premium Server",
+      "description": "VIP • SlowDNS (DNSTT)",
+      "countryCode": "BD",
+      "countryGroup": "BANGLADESH VIP",
+      "category": "VIP",
+      "protocolEngine": "SSH",
+      "subProtocol": "SLOWDNS",
+      "host": "এখানে_VIP_সার্ভারের_Host_বা_NS_বসাবেন",
+      "port": 22,
+      "sshUsername": "এখানে_VIP_SSH_Username_বসাবেন",
+      "sshPassword": "এখানে_VIP_SSH_Password_বসাবেন",
+      "network": "UDP",
+      "security": "None",
+      "tunnelOverDns": true,
+      "slowDnsNameserver": "এখানে_VIP_SlowDNS_Nameserver_বসাবেন",
+      "slowDnsPublicKey": "এখানে_VIP_64_অক্ষরের_Public_Key_বসাবেন",
       "dnsResolver": "8.8.8.8:53",
       "expiresAtMillis": 1796669574913
     }
   ]
-    }
+}
